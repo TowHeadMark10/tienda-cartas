@@ -1,35 +1,38 @@
 :root {
-    --fondo: #12151c;
-    --tarjeta: #1c212b;
-    --texto: #f1f3f7;
-    --gris: #9aa3b5;
-    --acento: #f5c518;
-    --whatsapp: #25d366;
+  --fondo: #12151c;
+  --tarjeta: #1c212b;
+  --texto: #f1f3f7;
+  --gris: #9aa3b5;
+  --acento: #f5c518;
+  --whatsapp: #25d366;
 }
 
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    font-family: system-ui, -apple-system, sans-serif;
-    background: var(--fondo);
-    color: var(--texto);
-    line-height: 1.4;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.4;
 }
 
 header {
-    text-align: center;
-    padding: 2rem 1rem 1rem;
+  text-align: center;
+  padding: 2rem 1rem 1rem;
 }
 
 header h1 {
-    font-size: 1.8rem;
+  font-size: 1.8rem;
 }
 
 header p {
-    color: var(--gris);
-    margin-top: 0.4rem;
+  color: var(--gris);
+  margin-top: 0.4rem;
 }
