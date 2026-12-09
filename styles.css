@@ -48,7 +48,7 @@ main {
 @media (min-width: 700px) {
   main {
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 1.5 rem;
+    gap: 1.5rem;
   }
 }
 
