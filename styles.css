@@ -1,0 +1,104 @@
+:root {
+  --fondo: #12151c;
+  --tarjeta: #1c212b;
+  --texto: #f1f3f7;
+  --gris: #9aa3b5;
+  --acento: #f5c518;
+  --whatsapp: #25d366;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.4;
+}
+
+header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+header p {
+  color: var(--gris);
+  margin-top: 0.4rem;
+}
+main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  padding: 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+@media (min-width: 700px) {
+  main {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+.carta img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 5 / 7;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.carta {
+  background: var(--tarjeta);
+  border-radius: 12px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.carta h2 {
+  font-size: 1rem;
+}
+
+.detalle {
+  color: var(--gris);
+  font-size: 0.85rem;
+}
+
+.etiquetas span {
+  display: inline-block;
+  font-size: 0.75rem;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+}
+
+.precio {
+  color: var(--acento);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.boton {
+  margin-top: auto;
+  background: var(--whatsapp);
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.6rem;
+  border-radius: 8px;
+}
