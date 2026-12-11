@@ -134,3 +134,10 @@ main {
 .filtros::-webkit-scrollbar {
   display: none;
 }
+
+.vacio {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--gris);
+  padding: 2rem 0;
+}

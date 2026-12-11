@@ -8,6 +8,10 @@ function mostrarCartas(deporte) {
   if (deporte !== "todos") {
     lista = cartas.filter((carta) => carta.deporte === deporte);
   }
+  if (lista.length === 0) {
+    contenedor.innerHTML = `<p class="vacio">Por ahora no hay cartas de este deporte. ¡Pregúntame por WhatsApp!</p>`;
+    return;
+  }
 
   lista.forEach((carta) => {
     let etiquetas = "";
