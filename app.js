@@ -1,20 +1,29 @@
 const contenedor = document.querySelector("main");
+const botones = document.querySelectorAll(".filtros button");
 
-cartas.forEach((carta) => {
-  let etiquetas = "";
+function mostrarCartas(deporte) {
+  contenedor.innerHTML = "";
 
-  if (carta.numerada) {
-    etiquetas += `<span>🔢 /${carta.numerada}</span>`;
+  let lista = cartas;
+  if (deporte !== "todos") {
+    lista = cartas.filter((carta) => carta.deporte === deporte);
   }
-  if (carta.autografo) {
-    etiquetas += `<span>✍️ Autógrafo</span>`;
-  }
-  if (carta.psa) {
-    etiquetas += `<span>🏅 PSA ${carta.psa}</span>`;
-  }
-  const mensaje = `Hola, me interesa la carta ${carta.jugador} ${carta.anio} ${carta.marca} ${carta.serie}`;
-  const link = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
-  contenedor.innerHTML += `
+
+  lista.forEach((carta) => {
+    let etiquetas = "";
+
+    if (carta.numerada) {
+      etiquetas += `<span>🔢 /${carta.numerada}</span>`;
+    }
+    if (carta.autografo) {
+      etiquetas += `<span>✍️ Autógrafo</span>`;
+    }
+    if (carta.psa) {
+      etiquetas += `<span>🏅 PSA ${carta.psa}</span>`;
+    }
+    const mensaje = `Hola, me interesa la carta ${carta.jugador} ${carta.anio} ${carta.marca} ${carta.serie}`;
+    const link = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+    contenedor.innerHTML += `
   <article class="carta">
     <img src="${carta.foto}" alt="${carta.jugador} ${carta.serie}" />
     <h2>${carta.jugador}</h2>
@@ -24,4 +33,15 @@ cartas.forEach((carta) => {
     <a class="boton" href="${link}" target="_blank" rel="noopener">Lo quiero</a>
     </article>
     `;
+  });
+}
+
+botones.forEach((boton) => {
+  boton.addEventListener("click", () => {
+    botones.forEach((b) => b.classList.remove("activo"));
+    boton.classList.add("activo");
+    mostrarCartas(boton.dataset.deporte);
+  });
 });
+
+mostrarCartas("todos");
