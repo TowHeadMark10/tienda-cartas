@@ -12,6 +12,8 @@ cartas.forEach((carta) => {
   if (carta.psa) {
     etiquetas += `<span>🏅 PSA ${carta.psa}</span>`;
   }
+  const mensaje = `Hola, me interesa la carta ${carta.jugador} ${carta.anio} ${carta.marca} ${carta.serie}`;
+  const link = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
   contenedor.innerHTML += `
   <article class="carta">
     <img src="${carta.foto}" alt="${carta.jugador} ${carta.serie}" />
@@ -19,7 +21,7 @@ cartas.forEach((carta) => {
     <p class="detalle">${carta.anio} ${carta.marca} · ${carta.serie}</p>
     <div class="etiquetas">${etiquetas}</div>
     <p class="precio">$${carta.precio.toLocaleString("es-MX")} MXN</p>
-    <a class="boton" href="#">Lo quiero</a>
+    <a class="boton" href="${link}" target="_blank" rel="noopener">Lo quiero</a>
     </article>
     `;
 });
