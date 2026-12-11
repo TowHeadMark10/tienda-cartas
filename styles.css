@@ -60,6 +60,38 @@ main {
   border-radius: 8px;
 }
 
+.galeria {
+  position: relative;
+}
+
+.fotos {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.fotos::-webkit-scrollbar {
+  display: none;
+}
+
+.fotos img {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+.pista {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.5rem;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
 .carta {
   background: var(--tarjeta);
   border-radius: 12px;
@@ -76,6 +108,12 @@ main {
 .detalle {
   color: var(--gris);
   font-size: 0.85rem;
+}
+
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
 }
 
 .etiquetas span {

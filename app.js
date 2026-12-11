@@ -25,11 +25,24 @@ function mostrarCartas(deporte) {
     if (carta.psa) {
       etiquetas += `<span>🏅 PSA ${carta.psa}</span>`;
     }
+
+    let imagenes = "";
+    carta.fotos.forEach((foto) => {
+      imagenes += `<img src="${foto}" alt="${carta.jugador} ${carta.serie}" />`;
+    });
+
+    let pista = "";
+    if (carta.fotos.length > 1) {
+      pista = `<span class="pista">↔ ${carta.fotos.length} fotos</span>`;
+    }
     const mensaje = `Hola, me interesa la carta ${carta.jugador} ${carta.anio} ${carta.marca} ${carta.serie}`;
     const link = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
     contenedor.innerHTML += `
   <article class="carta">
-    <img src="${carta.foto}" alt="${carta.jugador} ${carta.serie}" />
+    <div class="galeria">
+      <div class="fotos">${imagenes}</div>
+      ${pista}
+    </div>
     <h2>${carta.jugador}</h2>
     <p class="detalle">${carta.anio} ${carta.marca} · ${carta.serie}</p>
     <div class="etiquetas">${etiquetas}</div>
