@@ -29,7 +29,7 @@ function mostrarCartas(deporte) {
     const link = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
     contenedor.innerHTML += `
   <article class="carta">
-    <img src="${carta.foto}" alt="${carta.jugador} ${carta.serie}" />
+    <img src="${carta.fotos[0]}" alt="${carta.jugador} ${carta.serie}" />
     <h2>${carta.jugador}</h2>
     <p class="detalle">${carta.anio} ${carta.marca} · ${carta.serie}</p>
     <div class="etiquetas">${etiquetas}</div>

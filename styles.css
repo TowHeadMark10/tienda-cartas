@@ -78,6 +78,12 @@ main {
   font-size: 0.85rem;
 }
 
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
 .etiquetas span {
   display: inline-block;
   font-size: 0.75rem;
