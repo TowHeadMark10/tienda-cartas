@@ -1,3 +1,5 @@
+const telefono = "520000000000";
+
 const cartas = [
   {
     jugador: "Lamine Yamal",
