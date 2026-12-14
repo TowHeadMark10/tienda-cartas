@@ -61,4 +61,19 @@ botones.forEach((boton) => {
   });
 });
 
+const visor = document.querySelector("#visor");
+const visorImg = document.querySelector("#visor-img");
+
+contenedor.addEventListener("click", (evento) => {
+  if (evento.target.tagName === "IMG") {
+    visorImg.src = evento.target.src;
+    visorImg.alt = evento.target.alt;
+    visor.showModal();
+  }
+});
+
+visor.addEventListener("click", () => {
+  visor.close();
+});
+
 mostrarCartas("todos");

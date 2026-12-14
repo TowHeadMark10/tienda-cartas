@@ -179,3 +179,26 @@ main {
   color: var(--gris);
   padding: 2rem 0;
 }
+
+.fotos img {
+  cursor: zoom-in;
+}
+
+#visor {
+  border: none;
+  padding: 0;
+  background: transparent;
+  margin: auto;
+}
+
+#visor::backdrop {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+#visor img {
+  display: block;
+  max-width: 95vw;
+  max-height: 90vh;
+  object-fit: contain;
+  cursor: zoom-out;
+}
