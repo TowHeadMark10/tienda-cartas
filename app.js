@@ -25,6 +25,9 @@ function mostrarCartas(deporte) {
     if (carta.psa) {
       etiquetas += `<span>🏅 PSA ${carta.psa}</span>`;
     }
+    if (carta.patch) {
+      etiquetas += `<span>🧵 Patch</span>`;
+    }
 
     let imagenes = "";
     carta.fotos.forEach((foto) => {
