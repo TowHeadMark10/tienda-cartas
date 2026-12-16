@@ -22,8 +22,8 @@ function mostrarCartas(deporte) {
     if (carta.autografo) {
       etiquetas += `<span>✍️ Autógrafo</span>`;
     }
-    if (carta.psa) {
-      etiquetas += `<span>🏅 PSA ${carta.psa}</span>`;
+    if (carta.calificacion) {
+      etiquetas += `<span>🏅 ${carta.calificacion}</span>`;
     }
     if (carta.patch) {
       etiquetas += `<span>🧵 Patch</span>`;
