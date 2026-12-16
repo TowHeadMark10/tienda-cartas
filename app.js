@@ -65,13 +65,16 @@ botones.forEach((boton) => {
 });
 
 const visor = document.querySelector("#visor");
-const visorImg = document.querySelector("#visor-img");
+const visorFotos = document.querySelector("#visor-fotos");
 
 contenedor.addEventListener("click", (evento) => {
   if (evento.target.tagName === "IMG") {
-    visorImg.src = evento.target.src;
-    visorImg.alt = evento.target.alt;
+    const tira = evento.target.parentElement;
+    visorFotos.innerHTML = tira.innerHTML;
     visor.showModal();
+
+    const indice = Array.from(tira.children).indexOf(evento.target);
+    visorFotos.scrollLeft = indice * visorFotos.clientWidth;
   }
 });
 
