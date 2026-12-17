@@ -28,6 +28,9 @@ function mostrarCartas(deporte) {
     if (carta.patch) {
       etiquetas += `<span>🧵 Patch</span>`;
     }
+    if (carta.rookie) {
+      etiquetas += `<span>🌟 RC</span>`;
+    }
 
     let imagenes = "";
     carta.fotos.forEach((foto) => {
