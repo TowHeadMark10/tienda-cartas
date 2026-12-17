@@ -2,6 +2,32 @@ const telefono = "520000000000";
 
 const cartas = [
   {
+    jugador: "Michael Jordan",
+    deporte: "nba",
+    marca: "Fleer Ultra",
+    serie: "Decade of Excellence",
+    anio: 1996,
+    numerada: null,
+    autografo: false,
+    patch: false,
+    calificacion: "PSA 9",
+    precio: 7000,
+    fotos: ["fotos/michael-jordan-excellence-frente.jpg"],
+  },
+  {
+    jugador: "Cooper Flag",
+    deporte: "nba",
+    marca: "Topps Now",
+    serie: "40+ points",
+    anio: 2025,
+    numerada: null,
+    autografo: false,
+    patch: false,
+    calificacion: "PSA 10",
+    precio: 1700,
+    fotos: ["fotos/cooper-flag-40points-frente.jpg"],
+  },
+  {
     jugador: "Lamine Yamal",
     deporte: "futbol",
     marca: "Topps",
