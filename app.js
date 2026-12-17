@@ -1,5 +1,6 @@
 const contenedor = document.querySelector("main");
 const botones = document.querySelectorAll(".filtros button");
+cartas.sort((a, b) => b.precio - a.precio);
 
 function mostrarCartas(deporte) {
   contenedor.innerHTML = "";
